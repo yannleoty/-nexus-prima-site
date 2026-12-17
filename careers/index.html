@@ -234,6 +234,49 @@
       outline: 2px solid var(--red);
       outline-offset: 6px;
     }
+    .careers-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #050505;
+}
+
+.careers-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: url("assets/mars-surface.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.30;
+  filter: saturate(0.85) contrast(1.08);
+}
+
+.careers-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.84) 0%,
+      rgba(0, 0, 0, 0.48) 45%,
+      rgba(0, 0, 0, 0.92) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.78) 0%,
+      rgba(0, 0, 0, 0.18) 100%
+    );
+  pointer-events: none;
+}
+
+.careers-hero > * {
+  position: relative;
+  z-index: 1;
+}
   </style>
 </head>
 
