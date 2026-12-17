@@ -246,11 +246,16 @@
   position: absolute;
   inset: 0;
   z-index: -2;
+
   background-image: url("assets/mars-surface.jpg");
   background-size: cover;
   background-position: center;
-  opacity: 0.30;
-  filter: saturate(0.85) contrast(1.08);
+
+  opacity: 0.52;
+  filter:
+    brightness(1.25)
+    saturate(1.05)
+    contrast(1.04);
 }
 
 .careers-hero::after {
@@ -258,21 +263,22 @@
   position: absolute;
   inset: 0;
   z-index: -1;
+
   background:
     linear-gradient(
       180deg,
-      rgba(0, 0, 0, 0.84) 0%,
-      rgba(0, 0, 0, 0.48) 45%,
-      rgba(0, 0, 0, 0.92) 100%
+      rgba(0, 0, 0, 0.64) 0%,
+      rgba(0, 0, 0, 0.22) 48%,
+      rgba(0, 0, 0, 0.78) 100%
     ),
     linear-gradient(
       90deg,
-      rgba(0, 0, 0, 0.78) 0%,
-      rgba(0, 0, 0, 0.18) 100%
+      rgba(0, 0, 0, 0.62) 0%,
+      rgba(0, 0, 0, 0.08) 100%
     );
+
   pointer-events: none;
 }
-
 .careers-hero > * {
   position: relative;
   z-index: 1;
