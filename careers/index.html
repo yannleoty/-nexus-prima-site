@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Careers | Nexus Prima</title>
+
+  <meta
+    name="description"
+    content="Join Nexus Prima in building a multiplanetary civilisation."
+  >
+
+  <link
+    rel="canonical"
+    href="https://nexusprima.org/careers/"
+  >
+
+  <link
+    rel="icon"
+    href="/favicon.svg"
+    type="image/svg+xml"
+    sizes="any"
+  >
+
+  <style>
+    :root {
+      --background: #050505;
+      --text: #f4f4f4;
+      --muted: #a5a5ab;
+      --border: #27272c;
+      --red: #ef3348;
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(100% - 48px, var(--max-width));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(5, 5, 5, 0.94);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    nav {
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+    }
+
+    .symbol {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+    }
+
+    .wordmark {
+      font-size: 0.9rem;
+      letter-spacing: 0.31rem;
+      white-space: nowrap;
+    }
+
+    .wordmark span {
+      color: var(--red);
+    }
+
+    .back-link {
+      color: var(--muted);
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover {
+      color: var(--text);
+    }
+
+    main {
+      min-height: calc(100vh - 260px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .careers-hero {
+      padding: clamp(110px, 18vw, 220px) 0;
+    }
+
+    .eyebrow {
+      color: var(--red);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.29rem;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 980px;
+      margin-top: 30px;
+      font-size: clamp(3.5rem, 9vw, 7.8rem);
+      font-weight: 500;
+      line-height: 0.95;
+      letter-spacing: -0.065em;
+    }
+
+    .careers-copy {
+      max-width: 760px;
+      margin-top: 56px;
+    }
+
+    .careers-copy p {
+      color: var(--muted);
+      font-size: clamp(1.15rem, 2vw, 1.48rem);
+      line-height: 1.65;
+    }
+
+    .careers-copy p + p {
+      margin-top: 34px;
+      color: var(--text);
+    }
+
+    .careers-contact {
+      display: inline-block;
+      margin-top: 50px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--red);
+      padding-bottom: 5px;
+      transition: color 0.2s ease;
+    }
+
+    .careers-contact:hover {
+      color: var(--text);
+    }
+
+    footer {
+      padding: 45px 0;
+    }
+
+    .footer-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .footer-contact {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .copyright {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 650px) {
+      .container {
+        width: min(100% - 40px, var(--max-width));
+      }
+
+      nav {
+        min-height: 84px;
+      }
+
+      .symbol {
+        width: 42px;
+        height: 42px;
+      }
+
+      .wordmark {
+        font-size: 0.72rem;
+        letter-spacing: 0.2rem;
+      }
+
+      .back-link {
+        font-size: 0.82rem;
+      }
+
+      .careers-hero {
+        padding: 100px 0;
+      }
+
+      h1 {
+        font-size: clamp(3.15rem, 16vw, 5rem);
+      }
+
+      .careers-copy {
+        margin-top: 40px;
+      }
+
+      .footer-content {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="container">
+
+      <a
+        class="brand"
+        href="/"
+        aria-label="Nexus Prima home"
+      >
+        <svg
+          class="symbol"
+          viewBox="0 0 100 100"
+          role="img"
+          aria-label="Nexus Prima symbol"
+        >
+          <circle
+            cx="50"
+            cy="50"
+            r="44"
+            fill="none"
+            stroke="#505057"
+            stroke-width="2.2"
+          />
+
+          <polygon
+            points="50,7 87,28 87,72 50,93 13,72 13,28"
+            fill="none"
+            stroke="#f4f4f4"
+            stroke-width="3"
+          />
+
+          <polygon
+            points="50,27 70,39 70,61 50,73 30,61 30,39"
+            fill="none"
+            stroke="#b8b8bd"
+            stroke-width="2.5"
+          />
+
+          <circle
+            cx="50"
+            cy="50"
+            r="7"
+            fill="#ef3348"
+          />
+        </svg>
+
+        <div class="wordmark">
+          NEXUS <span>PRIMA</span>
+        </div>
+      </a>
+
+      <a
+        class="back-link"
+        href="/"
+      >
+        Back to Nexus Prima
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+    <section class="careers-hero">
+      <div class="container">
+
+        <div class="eyebrow">
+          Nexus Prima Careers
+        </div>
+
+        <h1>
+          Join us in building a multiplanetary civilisation.
+        </h1>
+
+        <div class="careers-copy">
+          <p>
+            Nexus Prima is looking for exceptional individuals ready to help us
+            build the foundations of an interplanetary civilisation on Earth
+            and beyond as humanity works to become a multiplanetary species.
+          </p>
+
+          <p>
+            Let’s build humanity’s next chapter.
+          </p>
+        </div>
+
+        <a
+          class="careers-contact"
+          href="mailto:contact@nexusprima.org?subject=Careers%20at%20Nexus%20Prima"
+        >
+          Contact us
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+
+      <a
+        class="footer-contact"
+        href="mailto:contact@nexusprima.org"
+      >
+        contact@nexusprima.org
+      </a>
+
+      <div class="copyright">
+        © 2026 Nexus Prima
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
