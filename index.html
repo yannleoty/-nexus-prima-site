@@ -880,7 +880,44 @@
     </header>
 
   <main id="top">
+/* Blended galaxy hero background */
 
+.hero-scene::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 709 / 645;
+
+  background: url("./np-hero-galaxy.webp")
+    center top / 100% auto no-repeat;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    black 65%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    black 65%,
+    transparent 100%
+  );
+
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-scene::before {
+  z-index: 1;
+}
+
+.hero.hero--universe .hero-content {
+  z-index: 2;
+}
   
 <style>
   /* One continuous universe background */
