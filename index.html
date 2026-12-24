@@ -324,22 +324,35 @@
 
     /* Horizontal pillar images */
 
-    .area-media {
-      grid-column: 2 / -1;
-      width: 100%;
-      min-width: 0;
-      aspect-ratio: 16 / 9;
-      overflow: hidden;
-      background: #000;
-    }
+.area-media {
+  grid-column: 2 / -1;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+}
 
-    .area-media img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      object-position: center;
-    }
+.area-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Full-width pillar images on mobile */
+
+@media (max-width: 650px) {
+  .area-media {
+    grid-column: 1 / -1;
+    width: 100vw;
+    max-width: none;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+  }
+}
+    
 
     /* Display the complete AI artwork */
 
