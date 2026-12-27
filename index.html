@@ -422,7 +422,44 @@
       color: var(--red);
       font-size: 2rem;
     }
+/* Civilisational trajectory */
 
+.civilisation-trajectory {
+  padding: 55px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.trajectory-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.trajectory-flow span {
+  white-space: nowrap;
+}
+
+.trajectory-arrow {
+  color: var(--red);
+  font-size: 1.15em;
+}
+
+@media (max-width: 650px) {
+  .civilisation-trajectory {
+    padding: 35px 0;
+  }
+
+  .trajectory-flow {
+    gap: 5px;
+    font-size: clamp(0.65rem, 1.8vw, 0.8rem);
+  }
+}
     /* Closing statement */
 
     .closing {
