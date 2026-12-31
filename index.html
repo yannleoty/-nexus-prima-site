@@ -49,15 +49,33 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Nexus Prima">
 <meta name="twitter:image" content="https://nexusprima.org/np-hero-galaxy.webp">
-  <!-- Preferred site name for search engines -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "url": "https://nexusprima.org/",
-    "name": "Nexus Prima"
-  }
-  </script>
+  <!-- Nexus Prima search engine identity -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusprima.org/#organization",
+      "name": "Nexus Prima",
+      "url": "https://nexusprima.org/",
+      "logo": "https://nexusprima.org/np-icon-512.png",
+      "image": "https://nexusprima.org/np-hero-galaxy.webp",
+      "description": "A civilisational initiative dedicated to expanding human intelligence, helping humanity become a multiplanetary species, laying the foundations of an interplanetary economy and establishing networks of civilisations."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusprima.org/#website",
+      "url": "https://nexusprima.org/",
+      "name": "Nexus Prima",
+      "publisher": {
+        "@id": "https://nexusprima.org/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
 
   <style>
     :root {
