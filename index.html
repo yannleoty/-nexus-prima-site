@@ -1104,6 +1104,50 @@ background-repeat: no-repeat;
 .hero.hero--universe .hero-content {
   z-index: 2;
 }
+  /* Indexable universe imagery */
+
+.hero-scene {
+  background-image: none;
+}
+
+.hero-scene::after {
+  content: none;
+}
+
+.hero-universe-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-galaxy-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    black 65%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    black 0%,
+    black 65%,
+    transparent 100%
+  );
+}
   /* Interplanetary Economy artwork */
 
 .area-media--interplanetary {
